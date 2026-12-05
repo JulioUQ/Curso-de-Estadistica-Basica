@@ -238,4 +238,13 @@ Cuadernos, datos y `stats_toolkit` en el [repositorio del curso](https://github.
 Experimenta con la Normal, el Teorema Central del Límite, los intervalos de confianza y la potencia en el [laboratorio interactivo](laboratorio.qmd).
 :::
 :::
+::: {.eb-resource}
+[<i class="bi bi-signpost-2" aria-hidden="true"></i>]{.eb-icon .eb-icon-sm}
+
+::: {.eb-resource-body}
+#### Siguiente paso de la ruta {.unnumbered .unlisted}
+
+Al terminar, continúa con [Aprendizaje automático con Python · Parte 2](https://juliouq.github.io/curso-aprendizaje-automatico/): preparación de datos, modelos y su evaluación.
+:::
+:::
 :::

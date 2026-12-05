@@ -393,4 +393,6 @@ Con este módulo completamos el recorrido de **Estadística Básica**: describir
 
 Estas piezas son la base de prácticamente cualquier análisis de datos aplicado, desde un experimento A/B hasta un modelo predictivo; de hecho, la regresión lineal del Módulo 5 y el Naive Bayes del Módulo 2 son dos algoritmos de aprendizaje automático muy utilizados. El siguiente paso natural es la regresión múltiple, la clasificación y otros modelos predictivos.
 
+Ese es el punto de partida de [Aprendizaje automático con Python · Parte 2](https://juliouq.github.io/curso-aprendizaje-automatico/). Allí se retoma lo aprendido aquí para preparar los datos antes de modelar (ausentes, codificación, escalado y fuga de información) y para evaluar los modelos con datos que no han intervenido en su ajuste, con validación cruzada y métricas como la matriz de confusión y la curva ROC.
+
 Continúa con la [práctica del módulo](practica.ipynb).
