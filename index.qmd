@@ -244,7 +244,7 @@ Experimenta con la Normal, el Teorema Central del Límite, los intervalos de con
 ::: {.eb-resource-body}
 #### Siguiente paso de la ruta {.unnumbered .unlisted}
 
-Al terminar, continúa con [Aprendizaje automático con Python · Parte 2](https://juliouq.github.io/curso-aprendizaje-automatico/): preparación de datos, modelos y su evaluación.
+Al terminar, continúa con [Aprendizaje automático con Python · Parte 2](https://juliouq.github.io/curso-aprendizaje-automatico/): preparación de datos, modelos y su evaluación. La ruta termina con [Deep Learning con Python · Parte 3](https://juliouq.github.io/curso-deep-learning/): redes neuronales con PyTorch.
 :::
 :::
 :::
